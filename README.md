@@ -1,4 +1,4 @@
-# Personal AI Operating System — Starter Kit
+# Danny's Personal AI Operating System — Starter Kit
 
 Turn any AI assistant into a long-term collaborator instead of a goldfish. One prompt, a short interview, and your AI builds you a plain-text "operating system" it can read at the start of every session.
 
